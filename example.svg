@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310">
+<rect width="960" height="310" fill="#f6f5ee"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#15394a">
+<text x="155" y="39" font-size="19">±(3, 0, 1)</text>
+<polygon points="195.000,169.800 127.000,176.200 243.000,59.000" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="115.000,140.200 127.000,176.200 243.000,59.000" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="115.000,140.200 127.000,176.200 67.000,251.000" fill="#bfded1" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="195.000,169.800 127.000,176.200 67.000,251.000" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<text x="155" y="285" font-size="16">350 simple  /  34 overlap</text>
+<text x="475" y="39" font-size="19">10457623</text>
+<polygon points="394.976,146.378 444.295,146.378 345.657,85.975" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="485.527,119.316 444.295,146.378 345.657,85.975" fill="#ed5135" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="394.976,146.378 444.295,146.378 493.615,251.000" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="485.527,173.440 444.295,146.378 493.615,251.000" fill="#bfded1" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="485.527,173.440 520.288,138.454 493.615,251.000" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="568.547,128.279 520.288,138.454 493.615,251.000" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="568.547,128.279 520.288,138.454 604.343,59.000" fill="#bfded1" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="474.361,120.481 520.288,138.454 604.343,59.000" fill="#ed5135" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<text x="475" y="285" font-size="16">Overlapping faces 1, 3</text>
+<text x="795" y="39" font-size="19">01326754</text>
+<polygon points="721.082,240.794 782.164,240.794 660.000,165.985" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="833.229,207.278 782.164,240.794 660.000,165.985" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="833.229,207.278 802.775,154.330 660.000,165.985" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="748.262,126.775 802.775,154.330 660.000,165.985" fill="#bfded1" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="748.262,126.775 802.775,154.330 915.742,66.244" fill="#84c6ba" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="863.469,147.454 802.775,154.330 915.742,66.244" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="863.469,147.454 882.344,205.547 915.742,66.244" fill="#bfded1" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<polygon points="930.000,243.756 882.344,205.547 915.742,66.244" fill="#5099a7" fill-opacity=".73" stroke="#15394a" stroke-width="1.35"/>
+<text x="795" y="285" font-size="16">Simple</text>
+</g></svg>

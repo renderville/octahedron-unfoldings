@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite Andrey Gubin as project initiator. The research was AI-assisted."
+title: "Edge Unfoldings of Octahedra — Research Notes, Computations and Partial Lean Formalization"
+authors:
+  - given-names: Andrey
+    family-names: Gubin
+version: "1.0.0"
+license: CC0-1.0
